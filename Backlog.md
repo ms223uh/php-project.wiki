@@ -10,7 +10,8 @@
 
 |Krav|Prioritering|Status|
 |----|-------|------|
-|Inlog|Medel||
+|Inlog|Hög|Klar|
+|Personligsida|Hög||
 
 #### *Main*
 
