@@ -1,0 +1,3 @@
+## Vision
+
+Tanken bakom denna applikation/webbsida är att underlätta för dig som användare vad du ska handla i din livsmedelsbutik. Jag tänker utveckla en Shopping-List apllikation/webbsida. Du & din partner kan komma överens om vad ni ska handla. Ni lägger till era varor i/på applikationen/webbsidan. Säg att det bara är en utav er som åker iväg för att handla & den andra kommer på en vara som ni har glömt att lägga till i listan. Personen som är hemma & kommer på detta ska då enkelt kunna lägga till denna vara i listan.
