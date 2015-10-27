@@ -1,5 +1,3 @@
-## Backlog
-
 #### *Startsida*
 
 |Krav|Prioritering|Status|
