@@ -1,3 +1,6 @@
 ## Vision
 
-Tanken bakom denna applikation/webbsida är att underlätta för dig som användare vad du ska handla i din livsmedelsbutik. Jag tänker utveckla en Shopping-List apllikation/webbsida. Du & din partner kan komma överens om vad ni ska handla. Ni lägger till era varor i/på applikationen/webbsidan. Säg att det bara är en utav er som åker iväg för att handla & den andra kommer på en vara som ni har glömt att lägga till i listan. Personen som är hemma & kommer på detta ska då enkelt kunna lägga till denna vara i listan.
+Visionen för denna webbsida/applikation började som ett behov där internetanvändare kan ladda upp bilder & använda webbsidans/applikationens URL till bilden för att posta den på forum & andra sociala-medier. 
+Tanken som slog mig senare var att det kan vara kul att göra något med bilderna på sidan. Jag valde då att ge användaren tillgång till en gilla & en ogilla knapp på varje specifik bild. Användaren kan nu uttrycka sin uppfattning om sina egna & andras bilder.
+
+Man kan säga att webbsidan/applikationen är en mashup av Imgur, 9gag & Jodel.
