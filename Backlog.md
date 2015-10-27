@@ -4,28 +4,21 @@
 
 |Krav|Prioritering|Status|
 |----|-------|------|
-|Design|Låg||
-
-#### *Inlog*
-
-|Krav|Prioritering|Status|
-|----|-------|------|
-|Inlog|Hög|Klar|
-|Personligsida|Hög||
+|Design|Låg|Klar|
 
 #### *Main*
 
 |Krav|Prioritering|Status|
 |----|-------|------|
-|Skapa en lista|Hög||
-|Lägga till varor i listan|Hög||
-|Spara listan|Hög||
-|Uppdatera listan|Hög||
-|Dela listan med en annan person|Hög||
+|Se bilder|Hög|Klar|
+|Uttrycka sin känsla för bilden|Hög|Klar|
+|Se en specifik bild|Hög|Klar|
+|Kan sortera bilder|Hög|Klar|
 
-#### *Allmänt*
+#### *Upload*
 
 |Krav|Prioritering|Status|
 |----|-------|------|
-|Styla varorna beroende på status|Hög||
-|Säkerhet|Hög||
+|Välja en bild ifrån lokal enhet|Hög|Klar|
+|Ladda upp en bild|Hög|Klar|
+|Lägga till titel på bilden|Hög|Klar|
