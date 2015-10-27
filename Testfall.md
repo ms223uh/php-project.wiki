@@ -13,6 +13,7 @@ Se en specifik bild
 Kan sortera bilder
 - Ja, man kan sortera bilder. Detta efter senast tillagd & efter poäng
 
+
 #### *Upload*
 
 Välja en bild ifrån lokal enhet
